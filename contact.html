@@ -51,4 +51,36 @@ body{background:radial-gradient(ellipse at 8% 24%,rgba(91,192,190,.18),transpare
 @media(max-width:760px){.contact{grid-template-columns:1fr;gap:20px}.contact-card,.contact-form{padding:25px}}
 </style>
 <footer class="footer"><div class="wrap"><div class="footer-row"><div><a class="brand" href="index.html">Ajay Optical<small>See your style</small></a><p>Thoughtful eyewear for every day.</p></div><div class="footer-links"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="contact.html">Contact</a><a href="https://ajay-optical-admin.ajaykumarsab91.workers.dev/" target="_blank" rel="noopener">Admin</a></div></div><div class="copyright">© <span id="year"></span> Ajay Optical. All rights reserved.</div></div></footer>
-<script>document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('nav').classList.toggle('open'));document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));document.getElementById('year').textContent=new Date().getFullYear();document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('formNote').textContent='Thanks for your message. Please contact the shop directly until an email address is connected.';});</script></body></html>
+<script>document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('nav').classList.toggle('open'));document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));document.getElementById('year').textContent=new Date().getFullYear();document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('formNote').textContent='Thanks for your message. Please contact the shop directly until an email address is connected.';});</script>
+<style>
+/* Dark palette pass: only the four Ajay Optical brand colors */
+:root{--ink:#0B132B;--navy:#1C2541;--blue:#3A506B;--teal:#5BC0BE;--muted:#5BC0BE;--cream:#0B132B;--paper:#1C2541;--line:#3A506B}
+html,body{background:#0B132B!important;color:#5BC0BE}
+body{background:radial-gradient(ellipse at 10% 20%,rgba(91,192,190,.13),transparent 34%),radial-gradient(ellipse at 92% 65%,rgba(58,80,107,.34),transparent 38%),linear-gradient(145deg,#0B132B 0%,#1C2541 55%,#0B132B 100%)!important}
+.announcement{background:#0B132B;color:#5BC0BE;border-bottom:1px solid #3A506B}
+.header{background:rgba(11,19,43,.96);border-bottom:1px solid #3A506B}
+.brand{color:#5BC0BE}.brand small{color:#5BC0BE}
+.nav a{color:#5BC0BE}.nav a:hover,.nav a.current{color:#3A506B}
+.menu{color:#5BC0BE}
+.nav.open{background:#1C2541}
+.page-intro{background:linear-gradient(120deg,#0B132B 0%,#1C2541 58%,#3A506B 100%);border:1px solid #3A506B;box-shadow:0 22px 55px rgba(0,0,0,.32)}
+.page-intro .eyebrow,.page-intro p{color:#5BC0BE}.page-intro h1{color:#5BC0BE}
+.contact{background:transparent}
+.contact-card{background:linear-gradient(145deg,#0B132B 0%,#1C2541 58%,#3A506B 100%);border:1px solid #5BC0BE;box-shadow:0 20px 42px rgba(0,0,0,.38)}
+.contact-card .eyebrow,.contact-card h2,.contact-card p{color:#5BC0BE}
+.contact-form{background:#1C2541;border:1px solid #3A506B;box-shadow:0 18px 42px rgba(0,0,0,.35)}
+.field label{color:#5BC0BE}
+.field input,.field textarea{background:#3A506B;color:#5BC0BE;border:1px solid #5BC0BE}
+.field input::placeholder,.field textarea::placeholder{color:rgba(91,192,190,.72)}
+.field input:focus,.field textarea:focus{background:#1C2541;color:#5BC0BE;border-color:#5BC0BE;box-shadow:0 0 0 3px rgba(91,192,190,.18)}
+.btn{background:#5BC0BE;color:#0B132B;border:1px solid #5BC0BE;box-shadow:0 8px 18px rgba(0,0,0,.28)}
+.btn:hover{background:#3A506B;color:#5BC0BE}
+.form-note{color:#5BC0BE}
+.footer{background:linear-gradient(110deg,#0B132B,#1C2541 65%,#3A506B);color:#5BC0BE}
+.footer p,.copyright{color:#5BC0BE}.copyright{border-color:#3A506B}
+.footer-links a{color:#5BC0BE}
+@media(max-width:760px){.nav.open{background:#1C2541}.page-intro{background:linear-gradient(145deg,#0B132B,#1C2541 65%,#3A506B)}}
+@media(prefers-reduced-motion:reduce){.btn,.field input,.field textarea{transition:none}}
+</style>
+
+</body></html>
