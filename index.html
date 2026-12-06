@@ -14,7 +14,7 @@
 </head>
 <body>
 <div class="announcement">Thoughtful eyewear. Everyday confidence.</div>
-<header class="header"><a class="brand" href="#home">Ajay Optical<small>See your style</small></a><button class="menu" id="menuBtn" aria-label="Toggle menu">☰</button><nav class="nav" id="nav"><a href="#home">Home</a><a href="#shop">Shop</a><a href="#about">Our Story</a><a href="#contact">Contact</a></nav></header>
+<header class="header"><a class="brand" href="#home">Ajay Optical<small>See your style</small></a><button class="menu" id="menuBtn" aria-label="Toggle menu">☰</button><nav class="nav" id="nav"><a href="#home">Home</a><a href="#shop">Shop</a><a href="#about">Our Story</a><a href="#contact">Contact</a><a href="https://ajay-optical-admin.ajaykumarsab91.workers.dev/" target="_blank" rel="noopener">Admin</a></nav></header>
 <main>
 <section id="home">
 <div class="hero"><div class="hero-copy"><span class="eyebrow">The Ajay Optical edit</span><h1>Frames that<br>feel like you.</h1><p>Find your everyday favourite. Explore considered shapes, timeless silhouettes and fresh looks made to fit your style.</p><div><a class="btn" href="#shop">Explore designs →</a><a class="btn light" href="#contact">Get in touch</a></div></div><div class="hero-art"><svg viewBox="0 0 600 250" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M42 67Q46 42 78 40H238Q273 42 278 75L288 156Q284 204 235 210H107Q61 205 53 165Z M322 75Q327 42 362 40H522Q554 42 558 67L547 165Q539 205 493 210H365Q316 204 312 156Z" stroke="#253a33" stroke-width="13"/><path d="M278 87Q300 67 322 87M42 72L9 52M558 72L591 52" stroke="#253a33" stroke-width="13" stroke-linecap="round"/></svg></div></div>
@@ -25,17 +25,67 @@
 <section id="about"><div class="intro wrap"><span class="eyebrow">A little about us</span><h1>The way you see it.</h1><p>Good eyewear is more than a finishing touch. It is comfort, confidence and personality.</p></div><div class="wrap about"><div class="about-art"><svg viewBox="0 0 500 300" fill="none"><path d="M40 90Q44 48 91 48H206Q253 48 258 91L246 207Q241 247 194 249H101Q54 247 50 205Z M278 91Q283 48 330 48H445Q492 48 496 90L486 205Q480 247 433 249H340Q293 247 287 207Z M258 110Q268 92 278 110" stroke="#233b32" stroke-width="15"/></svg></div><div><span class="eyebrow">Ajay Optical</span><h2 class="section h2">Style should feel effortless.</h2><p>We believe the right pair of glasses can make an everyday difference. Explore versatile designs and timeless shapes to find a look that feels naturally yours.</p><p>Note the design and price you like, then get in touch or visit us to enquire.</p><a class="btn" href="#shop">Browse the collection →</a></div></div></section>
 <section id="contact"><div class="intro wrap"><span class="eyebrow">We'd love to hear from you</span><h1>Let's talk eyewear.</h1><p>Have a question about a design or its price? Send us a message.</p></div><div class="wrap contact"><div class="contact-card"><span class="eyebrow">Get in touch</span><h2>Here to help you find your fit.</h2><p>Tell us which design caught your eye and we'll help with your enquiry.</p><p><strong>Ajay Optical</strong><br>Phone: Add your contact number<br>Address: Add your shop address</p></div><form class="contact-form" id="contactForm"><div class="field"><label for="cname">Your name</label><input id="cname" required placeholder="Name"></div><div class="field"><label for="ccontact">Email or phone</label><input id="ccontact" required placeholder="How can we reach you?"></div><div class="field"><label for="cmessage">Your message</label><textarea id="cmessage" required placeholder="I'm interested in..."></textarea></div><button class="btn" type="submit">Prepare enquiry →</button><p id="formNote" style="font-size:12px;color:#697873">This form opens your email app when configured. Add your business email in the website code.</p></form></div></section>
 </main>
-<footer class="footer"><div class="wrap"><div class="footer-row"><div><a class="brand" href="#home">Ajay Optical<small>See your style</small></a><p>Thoughtful eyewear for every day.</p></div><div class="footer-links"><a href="#home">Home</a><a href="#shop">Shop</a><a href="#about">Our story</a><a href="#contact">Contact</a></div></div><div class="copyright">© <span id="year"></span> Ajay Optical. All rights reserved.</div></div></footer>
+<footer class="footer"><div class="wrap"><div class="footer-row"><div><a class="brand" href="#home">Ajay Optical<small>See your style</small></a><p>Thoughtful eyewear for every day.</p></div><div class="footer-links"><a href="#home">Home</a><a href="#shop">Shop</a><a href="#about">Our story</a><a href="#contact">Contact</a><a href="https://ajay-optical-admin.ajaykumarsab91.workers.dev/" target="_blank" rel="noopener">Admin</a></div></div><div class="copyright">© <span id="year"></span> Ajay Optical. All rights reserved.</div></div></footer>
 <script>
 const frame=(square=false)=>'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 160"><g fill="none" stroke="#263b34" stroke-width="9">'+(square?'M28 32Q30 18 44 18H118Q134 18 136 34L130 108Q127 124 111 124H50Q33 124 30 108Z M164 34Q166 18 182 18H256Q270 18 272 32L270 108Q267 124 250 124H189Q173 124 170 108Z':'M30 67C30 34 48 18 78 18H104C132 18 143 37 143 68V92C143 122 124 138 89 138H81C48 138 30 119 30 88Z M159 68C159 37 170 18 198 18H224C254 18 272 34 272 67V88C272 119 254 138 221 138H213C178 138 159 122 159 92Z')+'<path d="M143 58Q151 47 159 58M30 55L9 43M272 55L293 43" stroke-linecap="round"/></g></svg>';
-const products=[{name:'The Classic Round',category:'Optical',price:1299,image:frame()},{name:'Modern Square',category:'Optical',price:1599,image:frame(true)},{name:'Everyday Sun',category:'Sunglasses',price:1899,image:frame(true)}];
-let filter='All';const productsEl=document.getElementById('products');
-function render(){const shown=products.filter(p=>filter==='All'||p.category===filter);productsEl.innerHTML=shown.length?shown.map(p=>'<article class="product"><div class="product-image"><img alt="'+p.name+'" src="data:image/svg+xml;charset=utf-8,'+encodeURIComponent(p.image)+'"></div><div class="product-info"><div><h3>'+p.name+'</h3><p>'+p.category+'</p></div><span class="price">₹'+p.price.toLocaleString('en-IN')+'</span></div></article>').join(''):'<div class="empty">No designs in this category yet. Check back soon.</div>'}
+let products=[];
+let filter='All';
+const productsEl=document.getElementById('products');
+function render(){
+  const shown=products.filter(p=>filter==='All'||p.category===filter);
+  productsEl.replaceChildren();
+  if(!shown.length){
+    const empty=document.createElement('div');
+    empty.className='empty';
+    empty.textContent=products.length?'No designs in this category yet. Check another category.':'Our collection is being updated. Please check back soon.';
+    productsEl.append(empty);
+    return;
+  }
+  shown.forEach(p=>{
+    const article=document.createElement('article');
+    article.className='product';
+    const imageWrap=document.createElement('div');
+    imageWrap.className='product-image';
+    const img=document.createElement('img');
+    img.alt=p.name || 'Ajay Optical frame';
+    img.src=p.image;
+    img.loading='lazy';
+    imageWrap.append(img);
+    const info=document.createElement('div');
+    info.className='product-info';
+    const details=document.createElement('div');
+    const title=document.createElement('h3');
+    title.textContent=p.name || 'Untitled design';
+    const category=document.createElement('p');
+    category.textContent=p.category || 'Optical';
+    details.append(title,category);
+    const price=document.createElement('span');
+    price.className='price';
+    price.textContent='₹'+Number(p.price || 0).toLocaleString('en-IN');
+    info.append(details,price);
+    article.append(imageWrap,info);
+    productsEl.append(article);
+  });
+}
+async function loadProducts(){
+  productsEl.textContent='Loading designs...';
+  try{
+    const response=await fetch('products.json?v='+Date.now(),{cache:'no-store'});
+    if(!response.ok) throw new Error('Catalogue is not available yet.');
+    const data=await response.json();
+    products=Array.isArray(data)?data:[];
+    render();
+  }catch(error){
+    products=[];
+    productsEl.textContent='We could not load the collection right now. Please refresh in a moment.';
+    console.error('Ajay Optical catalogue:',error);
+  }
+}
 document.getElementById('filters').addEventListener('click',e=>{const b=e.target.closest('[data-filter]');if(!b)return;filter=b.dataset.filter;document.querySelectorAll('.filter').forEach(x=>x.classList.toggle('active',x===b));render()});
 document.querySelectorAll('[data-cat]').forEach(a=>a.addEventListener('click',()=>{filter=a.dataset.cat;document.querySelectorAll('.filter').forEach(x=>x.classList.toggle('active',x.dataset.filter===filter));render()}));
 document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('nav').classList.toggle('open'));
 document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
 document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('formNote').textContent='Thanks! Please contact the shop directly until an email address is connected.'});
-document.getElementById('year').textContent=new Date().getFullYear();render();
+document.getElementById('year').textContent=new Date().getFullYear();loadProducts();
 </script>
 </body></html>
