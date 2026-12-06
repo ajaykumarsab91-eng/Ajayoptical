@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0B132B">
+<meta name="description" content="Explore current special offers at Ajay Optical.">
+<title>Offers | Ajay Optical</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0B132B;--navy:#1C2541;--blue:#3A506B;--teal:#5BC0BE;--muted:#b8c9d7}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 12% 18%,#5bc0be20,transparent 32%),linear-gradient(145deg,#0B132B,#1C2541 60%,#0B132B);color:#5BC0BE;font-family:'DM Sans',sans-serif;min-height:100vh}a{color:inherit;text-decoration:none}
+.announcement{background:#0B132B;text-align:center;padding:10px;font-size:10px;letter-spacing:.16em;text-transform:uppercase;border-bottom:1px solid #3A506B}
+.header{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 6vw;position:sticky;top:0;background:#0B132BFA;z-index:5;border-bottom:1px solid #3A506B}
+.brand{font:600 27px 'Playfair Display',serif;color:#5BC0BE}.brand small{display:block;font:9px 'DM Sans';letter-spacing:.3em;text-transform:uppercase}
+.nav{display:flex;gap:30px}.nav a{font-size:12px;letter-spacing:.1em;text-transform:uppercase}.nav a:hover,.nav a.current{color:white}
+.menu{display:none;background:none;border:0;font-size:25px;color:#5BC0BE}.wrap{width:min(1160px,88%);margin:auto}
+.intro{margin:34px auto 42px;text-align:center;padding:72px 22px;border:1px solid #3A506B;border-radius:24px;background:linear-gradient(120deg,#0B132B,#1C2541 60%,#3A506B);box-shadow:0 20px 55px #0005}
+.eyebrow{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:#5BC0BE;font-weight:800}
+h1{font:clamp(42px,6vw,68px) 'Playfair Display',serif;color:white;margin:14px 0}
+.intro p{color:#c9d9e5;max-width:570px;margin:auto;line-height:1.8;font-size:14px}
+.products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;padding-bottom:70px}
+.product{background:#5BC0BE;color:#0B132B;border:2px solid #5BC0BE;border-radius:18px;padding:13px;box-shadow:0 14px 30px #0005;transition:transform .25s,box-shadow .25s}
+.product:hover{transform:translateY(-6px);box-shadow:0 22px 42px #0007}
+.product-image{aspect-ratio:1;background:#3A506B;border-radius:12px;overflow:hidden}
+.product-image img{width:100%;height:100%;object-fit:contain;padding:12px}
+.product-info{display:flex;justify-content:space-between;gap:12px;padding:16px 5px 7px}
+.product-info h2{font:21px 'Playfair Display',serif;margin:0 0 6px;color:#0B132B}
+.category{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#0B132B}
+.prices{display:flex;flex-direction:column;align-items:flex-end;gap:4px;white-space:nowrap}
+.old-price{text-decoration:line-through;font-size:12px;opacity:.7}
+.new-price{font-weight:800;font-size:17px}
+.discount{background:#0B132B;color:#5BC0BE;border-radius:20px;padding:5px 8px;font-size:10px;font-weight:800}
+.empty{grid-column:1/-1;text-align:center;padding:68px 22px;background:#1C2541;border:1px solid #3A506B;border-radius:20px;box-shadow:0 16px 40px #0004}
+.empty-icon{font-size:38px;color:#5BC0BE;margin-bottom:12px}
+.empty h2{font:30px 'Playfair Display',serif;color:white;margin:8px 0}
+.empty p{color:#c9d9e5;font-size:13px;line-height:1.7}
+.cta{display:inline-block;margin-top:12px;padding:13px 20px;border-radius:5px;background:#5BC0BE;color:#0B132B;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.footer{background:#0B132B;border-top:1px solid #3A506B;padding:35px 0;color:#5BC0BE}
+.footer-row{display:flex;justify-content:space-between;gap:22px;align-items:center}.footer-links{display:flex;gap:20px;flex-wrap:wrap;font-size:11px}
+.copyright{border-top:1px solid #3A506B;margin-top:24px;padding-top:16px;font-size:10px;color:#b8c9d7}
+@media(max-width:760px){.header{height:68px}.menu{display:block}.nav{display:none;position:absolute;top:68px;left:0;right:0;padding:20px 6%;background:#1C2541;flex-direction:column;gap:18px}.nav.open{display:flex}.products{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.intro{padding:52px 16px;margin-top:16px}.product{padding:9px}.product-info{padding:12px 3px 5px}.product-info h2{font-size:15px}.new-price{font-size:14px}.footer-row{display:block}.footer-links{margin-top:20px}}
+@media(max-width:380px){.products{gap:9px}.product-info{display:block}.prices{align-items:flex-start;margin-top:9px}}
+@media(prefers-reduced-motion:reduce){.product{transition:none}}
+</style>
+</head>
+<body>
+<div class="announcement">Thoughtful eyewear · Everyday confidence</div>
+<header class="header"><a class="brand" href="index.html">Ajay Optical<small>See your style</small></a><button class="menu" id="menuBtn" aria-label="Toggle menu">☰</button><nav class="nav" id="nav"><a href="index.html">Home</a><a href="shop.html">Shop</a><a class="current" href="offers.html">Offers</a><a href="contact.html">Contact</a><a href="https://ajay-optical-admin.ajaykumarsab91.workers.dev/" target="_blank" rel="noopener">Admin</a></nav></header>
+<main class="wrap">
+<section class="intro"><span class="eyebrow">Special offers</span><h1>Good finds. Better prices.</h1><p>Explore selected eyewear with special savings, chosen for you by Ajay Optical.</p></section>
+<section class="products" id="products"><div class="empty">Loading current offers...</div></section>
+</main>
+<footer class="footer"><div class="wrap"><div class="footer-row"><a class="brand" href="index.html">Ajay Optical<small>See your style</small></a><div class="footer-links"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="offers.html">Offers</a><a href="contact.html">Contact</a></div></div><div class="copyright">© <span id="year"></span> Ajay Optical. All rights reserved.</div></div></footer>
+<script>
+document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('nav').classList.toggle('open'));
+document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+const root=document.getElementById('products');
+(async()=>{
+ try{
+  const response=await fetch('products.json?v='+Date.now(),{cache:'no-store'});
+  if(!response.ok)throw new Error('Could not load products');
+  const data=await response.json();
+  const all=Array.isArray(data)?data:(Array.isArray(data.products)?data.products:[]);
+  const offers=all.filter(p=>Number(p.offerPercent)>0&&Number(p.offerPercent)<100);
+  root.replaceChildren();
+  if(!offers.length){
+   const empty=document.createElement('div');empty.className='empty';
+   const icon=document.createElement('div');icon.className='empty-icon';icon.textContent='✦';
+   const title=document.createElement('h2');title.textContent='There are currently no offers';
+   const copy=document.createElement('p');copy.textContent='Please check back soon for special offers from Ajay Optical.';
+   const link=document.createElement('a');link.className='cta';link.href='shop.html';link.textContent='Explore the shop';
+   empty.append(icon,title,copy,link);root.append(empty);return;
+  }
+  offers.forEach(p=>{
+   const card=document.createElement('article');card.className='product';
+   const imageBox=document.createElement('div');imageBox.className='product-image';
+   const img=document.createElement('img');img.src=p.image;img.alt=p.name||'Ajay Optical product';img.loading='lazy';imageBox.append(img);
+   const info=document.createElement('div');info.className='product-info';
+   const details=document.createElement('div');const name=document.createElement('h2');name.textContent=p.name||'Eyewear';
+   const category=document.createElement('div');category.className='category';category.textContent=p.category||'Optical';details.append(name,category);
+   const prices=document.createElement('div');prices.className='prices';
+   const old=document.createElement('span');old.className='old-price';old.textContent='₹'+Number(p.price).toLocaleString('en-IN');
+   const current=document.createElement('span');current.className='new-price';current.textContent='₹'+Math.round(Number(p.price)*(1-Number(p.offerPercent)/100)).toLocaleString('en-IN');
+   const badge=document.createElement('span');badge.className='discount';badge.textContent=Number(p.offerPercent)+'% OFF';
+   prices.append(old,current,badge);info.append(details,prices);card.append(imageBox,info);root.append(card);
+  });
+ }catch(error){
+  root.textContent='We could not load current offers. Please refresh in a moment.';
+  console.error(error);
+ }
+})();
+</script>
+</body></html>
