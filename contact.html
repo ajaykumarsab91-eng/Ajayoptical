@@ -39,12 +39,36 @@ body{background:radial-gradient(ellipse at 8% 24%,rgba(91,192,190,.18),transpare
 @media(max-width:760px){.nav{background:#eef4f8}.page-intro{padding:58px 20px 36px;margin-top:14px;border-radius:20px}.contact-card,.contact-form{padding:27px;border-radius:18px}}
 @media(prefers-reduced-motion:reduce){.btn,.field input,.field textarea{transition:none}}
 
-</style></head>
+</style><style id="mobile-contact-and-map">
+.contact-phone{color:#5BC0BE;font-weight:800;text-decoration:underline;text-underline-offset:3px}
+.map-section{padding:32px 0 12px}
+.map-heading h2{font:36px 'Playfair Display',serif;color:#fff;margin:10px 0}
+.map-heading p{color:#5BC0BE;font-size:14px}
+.map-frame{height:390px;border:1px solid #5BC0BE;border-radius:18px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.map-frame iframe{width:100%;height:100%;border:0;display:block}
+.map-button{margin-top:16px}
+@media(max-width:760px){.map-section{padding-top:24px}.map-frame{height:320px}}
+@media(max-width:600px){
+ .page-intro{padding:46px 16px 30px;margin-top:10px;border-radius:17px}
+ .page-intro h1{font-size:clamp(35px,10vw,46px);line-height:1.1}
+ .page-intro p{font-size:13px;line-height:1.7}
+ .contact{grid-template-columns:minmax(0,1fr);gap:16px;padding:8px 0 20px}
+ .contact-card,.contact-form{padding:22px 18px;border-radius:16px;min-width:0}
+ .contact-card h2{font-size:27px;line-height:1.2}
+ .contact-card p{font-size:13px;overflow-wrap:anywhere}
+ .contact-form .btn,.map-button{width:100%;min-height:48px;display:flex;justify-content:center;align-items:center}
+ .field input,.field textarea{font-size:16px;padding:13px}
+ .field textarea{min-height:115px}
+ .map-heading h2{font-size:30px}
+ .map-frame{height:280px}
+}
+</style>
+</head>
 <body><div class="announcement">Thoughtful eyewear. Everyday confidence.</div>
 <header class="header"><a class="brand" href="index.html">Ajay Optical<small>See your style</small></a><button class="menu" id="menuBtn" aria-label="Toggle menu">☰</button><nav class="nav" id="nav"><a class="" href="index.html">Home</a><a class="" href="shop.html">Shop</a><a class="current" href="contact.html">Contact</a><a href="https://ajay-optical-admin.ajaykumarsab91.workers.dev/" target="_blank" rel="noopener">Admin</a></nav></header>
 
 <main><section class="page-intro wrap"><span class="eyebrow">We'd love to hear from you</span><h1>Let's talk eyewear.</h1><p>Have a question about a design or its price? Send us a message.</p></section>
-<section class="wrap contact"><div class="contact-card"><span class="eyebrow">Get in touch</span><h2>Here to help you find your fit.</h2><p>Tell us which design caught your eye and we'll help with your enquiry.</p><p><strong>Ajay Optical</strong><br>Phone: <a class="contact-phone" href="tel:+916239491994">6239491994</a><br>Address: MV3V+M94, Baba Meer Shah, Majitha Road, Amritsar, Punjab 143001</p></div>
+<section class="wrap contact"><div class="contact-card"><span class="eyebrow">Get in touch</span><h2>Here to help you find your fit.</h2><p>Tell us which design caught your eye and we'll help with your enquiry.</p><p><strong>Ajay Optical</strong><br>Phone: <a class="contact-phone" href="tel:+916239491994">6239491994</a><br>Address: Near Baba Meer Shah, Main Bazar, Nehru Colony, Near Dr. Tandan, Majitha Road, Amritsar - 143001</p></div>
 <form class="contact-form" id="contactForm"><div class="field"><label for="cname">Your name</label><input id="cname" required placeholder="Name"></div><div class="field"><label for="ccontact">Email or phone</label><input id="ccontact" required placeholder="How can we reach you?"></div><div class="field"><label for="cmessage">Your message</label><textarea id="cmessage" required placeholder="I'm interested in..."></textarea></div><button class="btn" type="submit">Prepare enquiry →</button><p id="formNote" class="form-note">The enquiry form is not connected to an email address yet.</p></form></section></main>
 <style>
 .contact{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px;padding:10px 0 25px}.contact-card{background:var(--ink);color:white;padding:38px}.contact-card h2{font:32px 'Playfair Display',serif}.contact-card p{color:#c5d0c9;line-height:1.8;font-size:13px}.contact-form{background:var(--paper);padding:32px;border:1px solid var(--line)}.field{margin-bottom:17px}.field label{display:block;font-size:10px;letter-spacing:.13em;text-transform:uppercase;margin-bottom:8px;color:var(--muted)}.field input,.field textarea{width:100%;border:1px solid var(--line);padding:14px;font:14px 'DM Sans';background:white}.field textarea{min-height:120px;resize:vertical}.form-note{font-size:12px;color:var(--muted)}
@@ -52,7 +76,7 @@ body{background:radial-gradient(ellipse at 8% 24%,rgba(91,192,190,.18),transpare
 </style>
 
 <section class="wrap map-section">
- <div class="map-heading"><span class="eyebrow">Find our shop</span><h2>Visit Ajay Optical.</h2><p>Get directions to our store in Amritsar.</p></div>
+ <div class="map-heading"><span class="eyebrow">Find our shop</span><h2>Visit Ajay Optical.</h2><p>Near Baba Meer Shah, Main Bazar, Nehru Colony, Near Dr. Tandan, Majitha Road, Amritsar - 143001.</p></div>
  <div class="map-frame"><iframe title="Ajay Optical location on Google Maps" src="https://www.google.com/maps?q=31.654144%2C74.893457&z=17&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
  <a class="btn map-button" href="https://www.google.com/maps/dir/?api=1&destination=31.654144%2C74.893457" target="_blank" rel="noopener">Open in Google Maps ↗</a>
 </section>
@@ -115,28 +139,5 @@ body{color:#5BC0BE}
 .footer p,.footer-links a,.copyright{color:#5BC0BE}
 @media(max-width:760px){.nav.open{background:#1C2541}.nav a{color:#5BC0BE}}
 </style>
-</body></html>
-<style id="mobile-contact-and-map">
-.contact-phone{color:#5BC0BE;font-weight:800;text-decoration:underline;text-underline-offset:3px}
-.map-section{padding:32px 0 12px}
-.map-heading h2{font:36px 'Playfair Display',serif;color:#fff;margin:10px 0}
-.map-heading p{color:#5BC0BE;font-size:14px}
-.map-frame{height:390px;border:1px solid #5BC0BE;border-radius:18px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.35)}
-.map-frame iframe{width:100%;height:100%;border:0;display:block}
-.map-button{margin-top:16px}
-@media(max-width:760px){.map-section{padding-top:24px}.map-frame{height:320px}}
-@media(max-width:600px){
- .page-intro{padding:46px 16px 30px;margin-top:10px;border-radius:17px}
- .page-intro h1{font-size:clamp(35px,10vw,46px);line-height:1.1}
- .page-intro p{font-size:13px;line-height:1.7}
- .contact{grid-template-columns:minmax(0,1fr);gap:16px;padding:8px 0 20px}
- .contact-card,.contact-form{padding:22px 18px;border-radius:16px;min-width:0}
- .contact-card h2{font-size:27px;line-height:1.2}
- .contact-card p{font-size:13px;overflow-wrap:anywhere}
- .contact-form .btn,.map-button{width:100%;min-height:48px;display:flex;justify-content:center;align-items:center}
- .field input,.field textarea{font-size:16px;padding:13px}
- .field textarea{min-height:115px}
- .map-heading h2{font-size:30px}
- .map-frame{height:280px}
-}
-</style>
+</body>
+</html>
