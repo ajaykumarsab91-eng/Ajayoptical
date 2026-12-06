@@ -78,7 +78,7 @@ function renderProducts(){
 function setFilter(value){activeFilter=value;document.querySelectorAll('.filter').forEach(b=>b.classList.toggle('active',b.dataset.filter===value));}
 document.getElementById('filters').addEventListener('click',e=>{const b=e.target.closest('[data-filter]');if(!b)return;setFilter(b.dataset.filter);renderProducts();});
 setFilter(['All','Optical','Sunglasses','Premium'].includes(activeFilter)?activeFilter:'All');
-(async()=>{try{const response=await fetch('products.json?v='+Date.now(),{cache:'no-store'});if(!response.ok)throw new Error('Could not load products');const data=await response.json();allProducts=Array.isArray(data)?data:[];renderProducts();}catch(error){productsEl.textContent='We could not load the collection right now. Please refresh in a moment.';console.error(error);}})();</script>
+(async()=>{try{const response=await fetch('products.json?v='+Date.now(),{cache:'no-store'});if(!response.ok)throw new Error('Could not load products');const data=await response.json();allProducts=Array.isArray(data)?data:(Array.isArray(data.products)?data.products:[]);renderProducts();}catch(error){productsEl.textContent='We could not load the collection right now. Please refresh in a moment.';console.error(error);}})();</script>
 <style>
 /* Dark palette pass: only the four Ajay Optical brand colors */
 :root{--ink:#0B132B;--navy:#1C2541;--blue:#3A506B;--teal:#5BC0BE;--muted:#5BC0BE;--cream:#0B132B;--paper:#1C2541;--line:#3A506B}
@@ -139,3 +139,24 @@ body{color:#5BC0BE}
 @media(max-width:760px){.nav.open{background:#1C2541}.nav a{color:#5BC0BE}}
 </style>
 </body></html>
+<style id="mobile-shop">
+@media(max-width:600px){
+ .page-intro{padding:46px 16px 30px;margin-top:10px;border-radius:17px}
+ .page-intro h1{font-size:clamp(36px,10vw,48px);line-height:1.08}
+ .page-intro p{font-size:13px;line-height:1.7}
+ .filters{display:flex;flex-wrap:wrap;gap:8px;margin:5px 0 24px}
+ .filter{font-size:12px;padding:10px 14px;min-height:40px}
+ .products{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:5px 0 28px}
+ .product{padding:9px;border-radius:15px;min-width:0}
+ .product-image{aspect-ratio:1/1;overflow:hidden}
+ .product-image img{width:100%;height:100%;object-fit:contain;padding:7px}
+ .product-info{padding:12px 3px 5px}
+ .product-info h3{font-size:14px;line-height:1.3;overflow-wrap:anywhere}
+ .product-info p{font-size:11px;margin:5px 0}
+ .price{font-size:14px}
+ .product:hover{transform:translateY(-3px) scale(1.01)}
+ .empty{padding:20px;font-size:13px}
+}
+@media(max-width:360px){.products{gap:9px}.product{padding:7px}.product-info h3{font-size:13px}}
+@media(hover:none){.product:hover{transform:none}}
+</style>
