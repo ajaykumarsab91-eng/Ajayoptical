@@ -51,6 +51,27 @@
 .quick-specs p{margin:0;color:#c9d9e5;font-size:11px;line-height:1.6}
 @media(max-width:850px){.services-row{grid-template-columns:repeat(5,155px);overflow-x:auto;padding:3px 2px 14px;scroll-snap-type:x mandatory}.service{scroll-snap-align:center}.services-row::-webkit-scrollbar{height:5px}.services-row::-webkit-scrollbar-thumb{background:#9bbdc8;border-radius:9px}}
 @media(max-width:600px){.services-section{padding:55px 0 60px}.services-heading{margin-bottom:24px}.services-heading h2{font-size:35px}.services-row{grid-template-columns:repeat(5,148px);gap:10px}.service{min-height:138px;padding:16px 10px}.service-icon{width:43px;height:43px;font-size:22px}.service strong{font-size:11px}.quick-specs{margin-top:22px;padding:21px 17px;gap:14px;border-radius:13px}.quick-specs-icon{flex-basis:52px;width:52px;height:52px;font-size:29px}.quick-specs h3{font-size:23px;line-height:1.2}.quick-specs p{font-size:10px}}
+
+.lens-section{padding:88px 0;background:var(--navy);color:white}
+.lens-heading{text-align:center;max-width:690px;margin:0 auto 34px}
+.lens-heading h2{font:clamp(35px,4vw,49px) 'Playfair Display',serif;color:white;margin:10px 0}
+.lens-heading p{font-size:13px;line-height:1.8;color:#c4d3df;margin:0}
+.lens-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}
+.lens-chip{padding:15px 12px;border:1px solid #5bc0be55;border-radius:8px;background:#1c2541;color:#eafafa;text-align:center;font-size:12px;font-weight:700;line-height:1.4;transition:background .2s,border-color .2s,transform .2s}
+.lens-chip:hover{background:#263957;border-color:var(--aqua);transform:translateY(-3px)}
+.lens-brands{display:flex;align-items:center;justify-content:center;gap:22px;flex-wrap:wrap;margin:35px 0 28px;padding:20px;border-top:1px solid #ffffff25;border-bottom:1px solid #ffffff25}
+.lens-brands span{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#a9bdcd;font-weight:800}
+.lens-brands strong{font:600 22px 'Playfair Display',serif;color:var(--aqua)}
+.lens-brands i{width:1px;height:24px;background:#ffffff45}
+.lens-benefits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;margin-top:28px}
+.lens-benefit{display:flex;gap:12px;align-items:flex-start;padding:18px 14px;border-radius:10px;background:#ffffff0c;border:1px solid #ffffff18}
+.benefit-mark{flex:0 0 32px;width:32px;height:32px;border-radius:9px;background:var(--aqua);color:var(--navy);display:grid;place-items:center;font-size:19px}
+.lens-benefit h3{font-size:13px;line-height:1.45;color:white;margin:0 0 6px}
+.lens-benefit p{font-size:11px;line-height:1.65;color:#c4d3df;margin:0}
+.lens-note{text-align:center;font-size:10px;color:#a9bdcd;margin:22px 0 0;line-height:1.6}
+@media(max-width:850px){.lens-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.lens-benefits{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.lens-section{padding:60px 0}.lens-heading h2{font-size:35px}.lens-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.lens-chip{padding:13px 8px;font-size:11px}.lens-brands{gap:13px;margin:26px 0 20px}.lens-brands strong{font-size:19px}.lens-brands span{width:100%;text-align:center}.lens-brands i{display:none}.lens-benefits{grid-template-columns:1fr;gap:10px}.lens-benefit{padding:15px}}
+
 </style><style id="mobile-home">
 @media(max-width:600px){
  .hero-inner{padding:55px 0 34px;gap:0}
@@ -97,6 +118,44 @@
   <div class="quick-specs"><div class="quick-specs-icon">◷</div><div><span class="eyebrow">Fast service</span><h3>Your Specs, Ready in Just <em>5 Minutes</em></h3><p>Quick service on selected ready-stock spectacles.</p></div></div>
  </div>
 </section>
+
+<section class="lens-section">
+ <div class="wrap">
+  <div class="lens-heading">
+   <span class="eyebrow">Lens solutions &amp; technology</span>
+   <h2>The right lenses for your everyday.</h2>
+   <p>Explore a wide range of lens types, coatings and options to suit your vision and lifestyle.</p>
+  </div>
+  <div class="lens-grid">
+   <div class="lens-chip">Glass Quality</div>
+   <div class="lens-chip">Blue Cut</div>
+   <div class="lens-chip">Anti-Reflective</div>
+   <div class="lens-chip">Bifocal</div>
+   <div class="lens-chip">Anti-Clear</div>
+   <div class="lens-chip">Photochromic</div>
+   <div class="lens-chip">Progressive</div>
+   <div class="lens-chip">Super-Fitted</div>
+   <div class="lens-chip">Anti-Glare Blue Cut</div>
+   <div class="lens-chip">Blue Coating</div>
+   <div class="lens-chip">Photo Grey</div>
+   <div class="lens-chip">Photo Brown</div>
+  </div>
+  <div class="lens-brands">
+   <span>Brands available</span>
+   <strong>EssilorLuxottica</strong>
+   <i></i>
+   <strong>Crizal</strong>
+  </div>
+  <div class="lens-benefits">
+   <div class="lens-benefit"><span class="benefit-mark">✧</span><div><h3>Enhanced visual experience</h3><p>Reduce distracting light reflections.</p></div></div>
+   <div class="lens-benefit"><span class="benefit-mark">◇</span><div><h3>Increased lens resistance</h3><p>Make your lenses more resistant to scratches.</p></div></div>
+   <div class="lens-benefit"><span class="benefit-mark">◉</span><div><h3>Hassle-free lenses</h3><p>Smudge resistant, with water- and dust-repellent properties.</p></div></div>
+   <div class="lens-benefit"><span class="benefit-mark">☼</span><div><h3>Optimal UV protection</h3><p>Double-sided UV protection.</p></div></div>
+  </div>
+  <p class="lens-note">Availability and features vary by lens type and selected coating. Ask us which option is right for you.</p>
+ </div>
+</section>
+
 <section class="wrap section reveal"><div class="section-heading"><div><span class="eyebrow">Find your frame</span><h2>A look for every side of you.</h2></div><p>From everyday favourites to standout shades, explore the styles that match your day and your personality.</p></div><div class="categories"><a class="category" href="shop.html?category=Optical"><span class="number">01 / EVERYDAY</span><strong>Optical frames</strong><span>See the collection ↗</span></a><a class="category" href="shop.html?category=Sunglasses"><span class="number">02 / OUTDOORS</span><strong>Sun collection</strong><span>Find your shades ↗</span></a><a class="category" href="shop.html?category=Premium"><span class="number">03 / STAND OUT</span><strong>Premium picks</strong><span>Explore premium ↗</span></a></div></section>
 <section class="promise"><div class="wrap promise-grid reveal"><div class="promise-item"><div class="promise-icon">◉</div><h3>Find your fit</h3><p>Browse a range of frame styles and discover a look that feels right for you.</p></div><div class="promise-item"><div class="promise-icon">✦</div><h3>Style made simple</h3><p>Clear product photos and prices help you explore the collection with ease.</p></div><div class="promise-item"><div class="promise-icon">♡</div><h3>Made for your everyday</h3><p>From classic shapes to bold looks, find eyewear for the moments that matter.</p></div></div></section>
 <section class="home-band"><div class="wrap band-inner"><div><h2>Your style deserves a closer look.</h2><p>Browse the designs and find your next favourite frame.</p></div><div><a class="btn" href="shop.html">View all designs ↗</a><a class="btn" href="offers.html">View current offers ↗</a></div></div></section>
