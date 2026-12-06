@@ -1,3 +1,11 @@
 {
-  "products": []
+  "products": [
+    {
+      "id": "f933d56a-4c6d-4232-86c3-776436964159",
+      "name": "Steel sheet",
+      "category": "Optical",
+      "price": 1259,
+      "image": "https://ajaykumarsab91-eng.github.io/Ajayoptical/assets/uploads/1796549882762-33087bb4-7033-4b9b-a251-db33b911f0b2.png"
+    }
+  ]
 }
