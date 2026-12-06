@@ -45,7 +45,28 @@ body{background:radial-gradient(ellipse at 8% 18%,rgba(91,192,190,.17),transpare
 @media(max-width:760px){.nav{background:#eef4f8}.page-intro{padding:58px 20px 36px;margin-top:14px;border-radius:20px}.products{gap:17px;padding-left:3px;padding-right:3px}.product:hover{transform:translateY(-4px) scale(1.015)}}
 @media(prefers-reduced-motion:reduce){.product,.product-image img,.filter{transition:none}}
 
-</style></head>
+</style><style id="mobile-shop">
+@media(max-width:600px){
+ .page-intro{padding:46px 16px 30px;margin-top:10px;border-radius:17px}
+ .page-intro h1{font-size:clamp(36px,10vw,48px);line-height:1.08}
+ .page-intro p{font-size:13px;line-height:1.7}
+ .filters{display:flex;flex-wrap:wrap;gap:8px;margin:5px 0 24px}
+ .filter{font-size:12px;padding:10px 14px;min-height:40px}
+ .products{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:5px 0 28px}
+ .product{padding:9px;border-radius:15px;min-width:0}
+ .product-image{aspect-ratio:1/1;overflow:hidden}
+ .product-image img{width:100%;height:100%;object-fit:contain;padding:7px}
+ .product-info{padding:12px 3px 5px}
+ .product-info h3{font-size:14px;line-height:1.3;overflow-wrap:anywhere}
+ .product-info p{font-size:11px;margin:5px 0}
+ .price{font-size:14px}
+ .product:hover{transform:translateY(-3px) scale(1.01)}
+ .empty{padding:20px;font-size:13px}
+}
+@media(max-width:360px){.products{gap:9px}.product{padding:7px}.product-info h3{font-size:13px}}
+@media(hover:none){.product:hover{transform:none}}
+</style>
+</head>
 <body><div class="announcement">Thoughtful eyewear. Everyday confidence.</div>
 <header class="header"><a class="brand" href="index.html">Ajay Optical<small>See your style</small></a><button class="menu" id="menuBtn" aria-label="Toggle menu">☰</button><nav class="nav" id="nav"><a class="" href="index.html">Home</a><a class="current" href="shop.html">Shop</a><a class="" href="contact.html">Contact</a><a href="https://ajay-optical-admin.ajaykumarsab91.workers.dev/" target="_blank" rel="noopener">Admin</a></nav></header>
 
@@ -138,25 +159,5 @@ body{color:#5BC0BE}
 .footer p,.footer-links a,.copyright{color:#5BC0BE}
 @media(max-width:760px){.nav.open{background:#1C2541}.nav a{color:#5BC0BE}}
 </style>
-</body></html>
-<style id="mobile-shop">
-@media(max-width:600px){
- .page-intro{padding:46px 16px 30px;margin-top:10px;border-radius:17px}
- .page-intro h1{font-size:clamp(36px,10vw,48px);line-height:1.08}
- .page-intro p{font-size:13px;line-height:1.7}
- .filters{display:flex;flex-wrap:wrap;gap:8px;margin:5px 0 24px}
- .filter{font-size:12px;padding:10px 14px;min-height:40px}
- .products{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:5px 0 28px}
- .product{padding:9px;border-radius:15px;min-width:0}
- .product-image{aspect-ratio:1/1;overflow:hidden}
- .product-image img{width:100%;height:100%;object-fit:contain;padding:7px}
- .product-info{padding:12px 3px 5px}
- .product-info h3{font-size:14px;line-height:1.3;overflow-wrap:anywhere}
- .product-info p{font-size:11px;margin:5px 0}
- .price{font-size:14px}
- .product:hover{transform:translateY(-3px) scale(1.01)}
- .empty{padding:20px;font-size:13px}
-}
-@media(max-width:360px){.products{gap:9px}.product{padding:7px}.product-info h3{font-size:13px}}
-@media(hover:none){.product:hover{transform:none}}
-</style>
+</body>
+</html>
