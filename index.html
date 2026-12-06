@@ -33,12 +33,44 @@
 @media(max-width:850px){.hero-inner{grid-template-columns:1fr;gap:5px;padding:70px 0 50px}.hero{min-height:auto}.hero-copy{max-width:700px}.visual-stage{height:340px}.lens-card{max-width:370px;height:230px}.frame-lens{width:120px;height:95px}.frame-arm{top:63px}.section{padding:75px 0}.section-heading{display:block}.section-heading p{margin-top:12px}.categories{gap:14px}.category{min-height:205px;padding:22px}}
 @media(max-width:760px){.header{height:68px}.menu{display:block}.nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--bg);padding:20px 6%;flex-direction:column;align-items:flex-start;gap:18px;border-bottom:1px solid var(--line)}.nav.open{display:flex}.footer-row{display:block}.footer-links{margin-top:22px}.promise-grid{grid-template-columns:1fr;gap:25px}.band-inner{display:block}.hero h1{font-size:clamp(52px,13vw,76px)}}
 @media(max-width:560px){.categories{grid-template-columns:1fr}.category{min-height:175px}.visual-stage{height:290px}.lens-card{height:190px;gap:7px}.frame-lens{width:100px;height:78px;border-width:8px}.frame-arm{top:50px;right:15px;width:48px}.tag-one{right:-4px;top:20px}.tag-two{left:-3px;bottom:15px}.section{padding:62px 0}}
+
+.services-section{padding:76px 0 82px;background:linear-gradient(180deg,#e8f3f7 0%,#f4f8fb 100%);overflow:hidden}
+.services-heading{text-align:center;margin:0 auto 34px;max-width:650px}
+.services-heading h2{font:clamp(34px,4vw,48px) 'Playfair Display',serif;color:var(--navy);margin:10px 0}
+.services-heading p{font-size:13px;color:var(--muted);line-height:1.7;margin:0}
+.services-row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:stretch;gap:12px}
+.service{min-height:150px;padding:20px 12px;border:1px solid #cbdde7;background:#ffffffb8;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:15px;box-shadow:0 8px 22px #0b132b08;transition:transform .22s,box-shadow .22s}
+.service:hover{transform:translateY(-5px);box-shadow:0 14px 28px #0b132b15}
+.service-icon{width:48px;height:48px;border-radius:15px;background:var(--navy);color:var(--aqua);display:grid;place-items:center;font-size:25px;box-shadow:0 7px 15px #0b132b20}
+.service strong{font-size:12px;line-height:1.5;color:var(--navy);font-weight:800}
+.quick-specs{max-width:760px;margin:34px auto 0;padding:23px 30px;display:flex;align-items:center;justify-content:center;gap:22px;text-align:left;background:linear-gradient(110deg,var(--navy),var(--deep));border:1px solid #5bc0be66;border-radius:16px;box-shadow:0 18px 38px #0b132b20;color:white}
+.quick-specs-icon{flex:0 0 64px;width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:var(--aqua);color:var(--navy);font-size:35px}
+.quick-specs .eyebrow{color:var(--aqua);font-size:9px}
+.quick-specs h3{font:clamp(23px,3.2vw,34px) 'Playfair Display',serif;margin:5px 0;color:white}
+.quick-specs h3 em{font-style:normal;color:var(--aqua)}
+.quick-specs p{margin:0;color:#c9d9e5;font-size:11px;line-height:1.6}
+@media(max-width:850px){.services-row{grid-template-columns:repeat(5,155px);overflow-x:auto;padding:3px 2px 14px;scroll-snap-type:x mandatory}.service{scroll-snap-align:center}.services-row::-webkit-scrollbar{height:5px}.services-row::-webkit-scrollbar-thumb{background:#9bbdc8;border-radius:9px}}
+@media(max-width:600px){.services-section{padding:55px 0 60px}.services-heading{margin-bottom:24px}.services-heading h2{font-size:35px}.services-row{grid-template-columns:repeat(5,148px);gap:10px}.service{min-height:138px;padding:16px 10px}.service-icon{width:43px;height:43px;font-size:22px}.service strong{font-size:11px}.quick-specs{margin-top:22px;padding:21px 17px;gap:14px;border-radius:13px}.quick-specs-icon{flex-basis:52px;width:52px;height:52px;font-size:29px}.quick-specs h3{font-size:23px;line-height:1.2}.quick-specs p{font-size:10px}}
 </style></head>
 <body><div class="announcement">Thoughtful eyewear · Everyday confidence</div>
 <header class="header"><a class="brand" href="index.html">Ajay Optical<small>See your style</small></a><button class="menu" id="menuBtn" aria-label="Toggle menu">☰</button><nav class="nav" id="nav"><a class="current" href="index.html">Home</a><a href="shop.html">Shop</a><a href="contact.html">Contact</a><a href="https://ajay-optical-admin.ajaykumarsab91.workers.dev/" target="_blank" rel="noopener">Admin</a></nav></header>
 <main>
 <section class="hero"><div class="wrap hero-inner"><div class="hero-copy"><span class="eyebrow">The Ajay Optical edit</span><h1>See the world.<br><em>Own your look.</em></h1><p>Find the frames that feel like you. Explore everyday essentials, confident shapes and fresh styles made to bring your look together.</p><a class="btn" href="shop.html">Explore the collection <span>↗</span></a><div class="hero-note">A clearer view of your personal style</div></div>
 <div class="visual-stage" aria-label="Decorative illustration of modern eyeglass frames"><div class="visual-glow"></div><div class="lens-card"><div class="frame-lens"></div><div class="frame-bridge"></div><div class="frame-lens"></div><div class="frame-arm"></div></div><div class="float-tag tag-one">YOUR STYLE. YOUR FRAME.</div><div class="float-tag tag-two">AJAY OPTICAL ✦</div><span class="spark spark-one">✳</span><span class="spark spark-two">✦</span></div></div></section>
+
+<section class="services-section">
+ <div class="wrap">
+  <div class="services-heading"><span class="eyebrow">What we offer</span><h2>Services at Ajay Optical</h2><p>Everything you need for clearer vision and confident style.</p></div>
+  <div class="services-row">
+   <div class="service"><span class="service-icon">◉</span><strong>Spectacle Frames</strong></div>
+   <div class="service"><span class="service-icon">☼</span><strong>Latest Goggles &amp;<br>UV Protection Glasses</strong></div>
+   <div class="service"><span class="service-icon">◈</span><strong>Blue Cut Lenses</strong></div>
+   <div class="service"><span class="service-icon">◌</span><strong>Contact Lenses &amp;<br>Color Contact Lenses</strong></div>
+   <div class="service"><span class="service-icon">◎</span><strong>Computerized Eye<br>Testing Available</strong></div>
+  </div>
+  <div class="quick-specs"><div class="quick-specs-icon">◷</div><div><span class="eyebrow">Fast service</span><h3>Specs Ready in Just <em>5 Minutes</em></h3><p>Quick turnaround for selected ready-stock spectacles.</p></div></div>
+ </div>
+</section>
 <section class="wrap section reveal"><div class="section-heading"><div><span class="eyebrow">Find your frame</span><h2>A look for every you.</h2></div><p>From everyday favourites to standout shades, explore the styles that match your day and your personality.</p></div><div class="categories"><a class="category" href="shop.html?category=Optical"><span class="number">01 / EVERYDAY</span><strong>Optical frames</strong><span>See the collection ↗</span></a><a class="category" href="shop.html?category=Sunglasses"><span class="number">02 / OUTDOORS</span><strong>Sun collection</strong><span>Find your shades ↗</span></a><a class="category" href="shop.html?category=Premium"><span class="number">03 / STAND OUT</span><strong>Premium picks</strong><span>Explore premium ↗</span></a></div></section>
 <section class="promise"><div class="wrap promise-grid reveal"><div class="promise-item"><div class="promise-icon">◉</div><h3>Find your fit</h3><p>Browse a range of frame styles and discover a look that feels right for you.</p></div><div class="promise-item"><div class="promise-icon">✦</div><h3>Style made simple</h3><p>Clear product photos and prices help you explore the collection with ease.</p></div><div class="promise-item"><div class="promise-icon">♡</div><h3>Made for your everyday</h3><p>From classic shapes to bold looks, find eyewear for the moments that matter.</p></div></div></section>
 <section class="home-band"><div class="wrap band-inner"><div><h2>Your style deserves a closer look.</h2><p>Browse the designs and find your next favourite frame.</p></div><a class="btn" href="shop.html">View all designs ↗</a></div></section>
