@@ -40,7 +40,7 @@ body{background:radial-gradient(ellipse at 8% 18%,rgba(91,192,190,.17),transpare
 .product:hover .product-image img{transform:scale(1.065)}
 .product-info{padding:18px 7px 9px}
 .product-info h3{color:#0B132B}.product-info p{color:#3A506B}
-.price{color:#168f91}
+.price{color:#168f91}.sale-prices{display:flex;flex-direction:column;align-items:flex-end;gap:4px}.old-price{font-size:11px;color:#0B132B;text-decoration:line-through;opacity:.7}.sale-badge{display:inline-block;background:#0B132B;color:#5BC0BE;border-radius:20px;padding:4px 7px;font-size:10px;font-weight:800;white-space:nowrap}
 .empty{border:1px solid rgba(58,80,107,.14);border-radius:18px;box-shadow:0 12px 30px rgba(11,19,43,.07)}
 .footer{background:linear-gradient(115deg,#0B132B,#1C2541 65%,#3A506B)}
 @media(max-width:760px){.nav{background:#eef4f8}.page-intro{padding:58px 20px 36px;margin-top:14px;border-radius:20px}.products{gap:17px;padding-left:3px;padding-right:3px}.product:hover{transform:translateY(-4px) scale(1.015)}}
@@ -122,7 +122,7 @@ body{color:#5BC0BE}
 .product:hover{background:#5BC0BE!important;border-color:#fff!important;box-shadow:0 24px 48px rgba(0,0,0,.5),0 0 0 2px #5BC0BE}
 .product-image{background:#3A506B!important;border:1px solid #1C2541!important}
 .product-image:after{border-color:#5BC0BE!important}
-.product-info h3,.product-info p,.product-info .price{color:#0B132B!important}
+.product-info h3,.product-info p,.product-info .price,.product-info .old-price{color:#0B132B!important}.product-info .sale-badge{background:#0B132B!important;color:#5BC0BE!important}
 .product-info h3{font-weight:700}
 .product-info p{opacity:1}
 .empty{background:#1C2541;color:#fff;border:1px solid #3A506B}
@@ -132,12 +132,12 @@ body{color:#5BC0BE}
 </style>
 </head>
 <body><div class="announcement">Thoughtful eyewear. Everyday confidence.</div>
-<header class="header"><a class="brand" href="index.html">Ajay Optical<small>See your style</small></a><button class="menu" id="menuBtn" aria-label="Toggle menu">☰</button><nav class="nav" id="nav"><a class="" href="index.html">Home</a><a class="current" href="shop.html">Shop</a><a class="" href="contact.html">Contact</a><a href="https://ajay-optical-admin.ajaykumarsab91.workers.dev/" target="_blank" rel="noopener">Admin</a></nav></header>
+<header class="header"><a class="brand" href="index.html">Ajay Optical<small>See your style</small></a><button class="menu" id="menuBtn" aria-label="Toggle menu">☰</button><nav class="nav" id="nav"><a class="" href="index.html">Home</a><a class="current" href="shop.html">Shop</a><a href="offers.html">Offers</a><a class="" href="contact.html">Contact</a><a href="https://ajay-optical-admin.ajaykumarsab91.workers.dev/" target="_blank" rel="noopener">Admin</a></nav></header>
 
 <main><section class="page-intro wrap"><span class="eyebrow">The collection</span><h1>Find your frame.</h1><p>Browse our designs, compare styles and prices, then get in touch to enquire.</p></section>
 <section class="wrap shop-area"><div class="filters" id="filters"><button class="filter active" data-filter="All">All designs</button><button class="filter" data-filter="Optical">Optical</button><button class="filter" data-filter="Sunglasses">Sunglasses</button><button class="filter" data-filter="Premium">Premium</button></div><div class="products" id="products"><div class="empty">Loading designs...</div></div></section></main>
 
-<footer class="footer"><div class="wrap"><div class="footer-row"><div><a class="brand" href="index.html">Ajay Optical<small>See your style</small></a><p>Thoughtful eyewear for every day.</p></div><div class="footer-links"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="contact.html">Contact</a><a href="https://ajay-optical-admin.ajaykumarsab91.workers.dev/" target="_blank" rel="noopener">Admin</a></div></div><div class="copyright">© <span id="year"></span> Ajay Optical. All rights reserved.</div></div></footer>
+<footer class="footer"><div class="wrap"><div class="footer-row"><div><a class="brand" href="index.html">Ajay Optical<small>See your style</small></a><p>Thoughtful eyewear for every day.</p></div><div class="footer-links"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="offers.html">Offers</a><a href="contact.html">Contact</a><a href="https://ajay-optical-admin.ajaykumarsab91.workers.dev/" target="_blank" rel="noopener">Admin</a></div></div><div class="copyright">© <span id="year"></span> Ajay Optical. All rights reserved.</div></div></footer>
 <script>document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('nav').classList.toggle('open'));document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));document.getElementById('year').textContent=new Date().getFullYear();
 let allProducts=[];let activeFilter=new URLSearchParams(location.search).get('category')||'All';
 const productsEl=document.getElementById('products');
@@ -152,8 +152,17 @@ function renderProducts(){
   const info=document.createElement('div');info.className='product-info';
   const details=document.createElement('div');const name=document.createElement('h3');name.textContent=p.name||'Untitled design';
   const category=document.createElement('p');category.textContent=p.category||'Optical';details.append(name,category);
-  const price=document.createElement('span');price.className='price';price.textContent='₹'+Number(p.price||0).toLocaleString('en-IN');
-  info.append(details,price);card.append(imageBox,info);productsEl.append(card);
+  const priceBox=document.createElement('div');priceBox.className='sale-prices';
+  const discount=Number(p.offerPercent||0);
+  if(discount>0&&discount<100){
+   const oldPrice=document.createElement('span');oldPrice.className='old-price';oldPrice.textContent='₹'+Number(p.price||0).toLocaleString('en-IN');
+   const price=document.createElement('span');price.className='price';price.textContent='₹'+Math.round(Number(p.price||0)*(1-discount/100)).toLocaleString('en-IN');
+   const badge=document.createElement('span');badge.className='sale-badge';badge.textContent=discount+'% OFF';
+   priceBox.append(oldPrice,price,badge);
+  }else{
+   const price=document.createElement('span');price.className='price';price.textContent='₹'+Number(p.price||0).toLocaleString('en-IN');priceBox.append(price);
+  }
+  info.append(details,priceBox);card.append(imageBox,info);productsEl.append(card);
  });
 }
 function setFilter(value){activeFilter=value;document.querySelectorAll('.filter').forEach(b=>b.classList.toggle('active',b.dataset.filter===value));}
