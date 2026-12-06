@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#172b27"><meta name="description" content="Browse Ajay Optical designs, product images and prices."><title>Shop | Ajay Optical</title><style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+:root{--ink:#172b27;--muted:#697873;--cream:#f6f5ef;--paper:#fffefa;--line:#e5e5dc;--gold:#b28b54}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif}a{color:inherit;text-decoration:none}
+.announcement{background:var(--ink);color:#f6f5ef;text-align:center;padding:10px;font-size:10px;letter-spacing:.16em;text-transform:uppercase}
+.header{height:78px;display:flex;align-items:center;justify-content:space-between;padding:0 6vw;position:sticky;top:0;background:#f6f5efed;z-index:5;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+.brand{font:600 27px 'Playfair Display',serif}.brand small{display:block;font:9px 'DM Sans';letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+.nav{display:flex;align-items:center;gap:30px}.nav a{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#4e5b55}.nav a:hover,.nav a.current{color:var(--gold)}
+.menu{display:none;background:none;border:0;font-size:25px;color:var(--ink)}.wrap{width:min(1160px,88%);margin:auto}
+.eyebrow{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.btn{display:inline-block;padding:15px 23px;background:var(--ink);color:white;font-size:11px;letter-spacing:.12em;text-transform:uppercase;margin:14px 10px 0 0;border:1px solid var(--ink);cursor:pointer}.btn.light{background:transparent;color:var(--ink)}
+.page-intro{text-align:center;padding:68px 0 35px}.page-intro h1{font:clamp(38px,5vw,58px) 'Playfair Display',serif;margin:12px 0}.page-intro p{color:var(--muted);line-height:1.8;font-size:14px;max-width:550px;margin:0 auto}
+.footer{background:#111f1c;color:#f6f5ef;padding:42px 0 24px;margin-top:70px}.footer-row{display:flex;justify-content:space-between;gap:25px;align-items:center}.footer p{color:#aebbb3;font-size:12px}.footer-links{display:flex;gap:20px;flex-wrap:wrap;font-size:11px}.copyright{border-top:1px solid #ffffff20;margin-top:28px;padding-top:18px;color:#9eaaa3;font-size:10px}
+@media(max-width:760px){.header{height:68px}.menu{display:block}.nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--cream);padding:20px 6%;flex-direction:column;align-items:flex-start;gap:18px;border-bottom:1px solid var(--line)}.nav.open{display:flex}.footer-row{display:block}.footer-links{margin-top:22px}}
+</style></head>
+<body><div class="announcement">Thoughtful eyewear. Everyday confidence.</div>
+<header class="header"><a class="brand" href="index.html">Ajay Optical<small>See your style</small></a><button class="menu" id="menuBtn" aria-label="Toggle menu">☰</button><nav class="nav" id="nav"><a class="" href="index.html">Home</a><a class="current" href="shop.html">Shop</a><a class="" href="contact.html">Contact</a><a href="https://ajay-optical-admin.ajaykumarsab91.workers.dev/" target="_blank" rel="noopener">Admin</a></nav></header>
+
+<main><section class="page-intro wrap"><span class="eyebrow">The collection</span><h1>Find your frame.</h1><p>Browse our designs, compare styles and prices, then get in touch to enquire.</p></section>
+<section class="wrap shop-area"><div class="filters" id="filters"><button class="filter active" data-filter="All">All designs</button><button class="filter" data-filter="Optical">Optical</button><button class="filter" data-filter="Sunglasses">Sunglasses</button><button class="filter" data-filter="Premium">Premium</button></div><div class="products" id="products"><div class="empty">Loading designs...</div></div></section></main>
+<style>
+.filters{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:12px 0 35px}.filter{padding:10px 17px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;font:11px 'DM Sans';letter-spacing:.06em}.filter.active{background:var(--ink);color:white;border-color:var(--ink)}
+.products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:25px;padding-bottom:30px}.product{background:var(--paper);border:1px solid var(--line);padding:14px;min-width:0}.product-image{width:100%;aspect-ratio:1/1;background:#edf0e9;display:grid;place-items:center;overflow:hidden}.product-image img{display:block;width:100%;height:100%;object-fit:contain;padding:16px}.product-info{padding:17px 5px 7px;display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.product-info h3{font:21px 'Playfair Display',serif;margin:0 0 7px;overflow-wrap:anywhere}.product-info p{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.12em;margin:0}.price{font-size:15px;font-weight:700;white-space:nowrap;padding-top:2px}.empty{grid-column:1/-1;text-align:center;padding:55px 20px;background:var(--paper);color:var(--muted)}
+@media(max-width:850px){.products{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}@media(max-width:480px){.products{grid-template-columns:1fr;gap:18px}.product{padding:12px}.product-info h3{font-size:20px}}
+</style>
+<footer class="footer"><div class="wrap"><div class="footer-row"><div><a class="brand" href="index.html">Ajay Optical<small>See your style</small></a><p>Thoughtful eyewear for every day.</p></div><div class="footer-links"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="contact.html">Contact</a><a href="https://ajay-optical-admin.ajaykumarsab91.workers.dev/" target="_blank" rel="noopener">Admin</a></div></div><div class="copyright">© <span id="year"></span> Ajay Optical. All rights reserved.</div></div></footer>
+<script>document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('nav').classList.toggle('open'));document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));document.getElementById('year').textContent=new Date().getFullYear();
+let allProducts=[];let activeFilter=new URLSearchParams(location.search).get('category')||'All';
+const productsEl=document.getElementById('products');
+function renderProducts(){
+ const visible=allProducts.filter(p=>activeFilter==='All'||p.category===activeFilter);
+ productsEl.replaceChildren();
+ if(!visible.length){const empty=document.createElement('div');empty.className='empty';empty.textContent=allProducts.length?'No designs in this category yet.':'No products have been added yet. Please check back soon.';productsEl.append(empty);return;}
+ visible.forEach(p=>{
+  const card=document.createElement('article');card.className='product';
+  const imageBox=document.createElement('div');imageBox.className='product-image';
+  const img=document.createElement('img');img.src=p.image;img.alt=p.name||'Ajay Optical frame';img.loading='lazy';imageBox.append(img);
+  const info=document.createElement('div');info.className='product-info';
+  const details=document.createElement('div');const name=document.createElement('h3');name.textContent=p.name||'Untitled design';
+  const category=document.createElement('p');category.textContent=p.category||'Optical';details.append(name,category);
+  const price=document.createElement('span');price.className='price';price.textContent='₹'+Number(p.price||0).toLocaleString('en-IN');
+  info.append(details,price);card.append(imageBox,info);productsEl.append(card);
+ });
+}
+function setFilter(value){activeFilter=value;document.querySelectorAll('.filter').forEach(b=>b.classList.toggle('active',b.dataset.filter===value));}
+document.getElementById('filters').addEventListener('click',e=>{const b=e.target.closest('[data-filter]');if(!b)return;setFilter(b.dataset.filter);renderProducts();});
+setFilter(['All','Optical','Sunglasses','Premium'].includes(activeFilter)?activeFilter:'All');
+(async()=>{try{const response=await fetch('products.json?v='+Date.now(),{cache:'no-store'});if(!response.ok)throw new Error('Could not load products');const data=await response.json();allProducts=Array.isArray(data)?data:[];renderProducts();}catch(error){productsEl.textContent='We could not load the collection right now. Please refresh in a moment.';console.error(error);}})();</script></body></html>
