@@ -28,6 +28,13 @@
       "price": 2600,
       "image": "https://ajaykumarsab91-eng.github.io/Ajayoptical/assets/uploads/1796661686294-8a143ad9-870e-47cd-890d-d339dc59219b.png",
       "offerPercent": 30
+    },
+    {
+      "id": "51bf6dee-4995-4580-9bd9-26febb3d1b0e",
+      "name": "Premium",
+      "category": "Optical",
+      "price": 1650,
+      "image": "https://ajaykumarsab91-eng.github.io/Ajayoptical/assets/uploads/1796662044497-650f8e0c-7a63-46bd-b2d6-9ea6be4ded26.png"
     }
   ]
 }
