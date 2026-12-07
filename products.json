@@ -6,6 +6,13 @@
       "category": "Optical",
       "price": 1250,
       "image": "https://ajaykumarsab91-eng.github.io/Ajayoptical/assets/uploads/1796661442190-73b22855-4376-46c6-956a-ff45d7c340fc.png"
+    },
+    {
+      "id": "0c6b2520-4e9d-48ef-9561-7f4d1833b8be",
+      "name": "Premium",
+      "category": "Optical",
+      "price": 1250,
+      "image": "https://ajaykumarsab91-eng.github.io/Ajayoptical/assets/uploads/1796661562507-12cc4275-7dc9-43f9-aca1-ec31119e7a98.png"
     }
   ]
 }
