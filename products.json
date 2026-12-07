@@ -1,3 +1,11 @@
 {
-  "products": []
+  "products": [
+    {
+      "id": "37c0a76a-992e-421e-8ba8-7bb4e28ee75b",
+      "name": "Premium",
+      "category": "Optical",
+      "price": 1250,
+      "image": "https://ajaykumarsab91-eng.github.io/Ajayoptical/assets/uploads/1796661442190-73b22855-4376-46c6-956a-ff45d7c340fc.png"
+    }
+  ]
 }
