@@ -70,6 +70,13 @@
       "category": "Sunglasses",
       "price": 850,
       "image": "https://ajaykumarsab91-eng.github.io/Ajayoptical/assets/uploads/1796839860750-d75f6fb5-fab7-4c27-91c6-be72bed2a7df.png"
+    },
+    {
+      "id": "285a9b23-e1b6-48a0-93aa-b70e8fccaa53",
+      "name": "Cartier",
+      "category": "Sunglasses",
+      "price": 1250,
+      "image": "https://ajaykumarsab91-eng.github.io/Ajayoptical/assets/uploads/1796840039122-f16fbea3-9e49-4d3b-ab19-990ca92b5ea5.png"
     }
   ]
 }
