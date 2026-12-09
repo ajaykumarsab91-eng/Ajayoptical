@@ -56,6 +56,13 @@
       "category": "Sunglasses",
       "price": 850,
       "image": "https://ajaykumarsab91-eng.github.io/Ajayoptical/assets/uploads/1796839813331-3c91610e-4528-4dc2-bb62-db4662ad8deb.png"
+    },
+    {
+      "id": "dfe2b583-fc44-4dec-bdd4-e03afd925b41",
+      "name": "Rayban",
+      "category": "Sunglasses",
+      "price": 850,
+      "image": "https://ajaykumarsab91-eng.github.io/Ajayoptical/assets/uploads/1796839840066-8f73baa4-63d2-4b02-b266-b5a97ac1d7c8.png"
     }
   ]
 }
