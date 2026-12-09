@@ -42,6 +42,13 @@
       "category": "Optical",
       "price": 1650,
       "image": "https://ajaykumarsab91-eng.github.io/Ajayoptical/assets/uploads/1796839003601-e141ab52-fa8c-4203-8601-7551cc3881c3.png"
+    },
+    {
+      "id": "12bdb8c7-1bcf-4954-8d71-51b4d2da80e2",
+      "name": "Bent",
+      "category": "Optical",
+      "price": 1250,
+      "image": "https://ajaykumarsab91-eng.github.io/Ajayoptical/assets/uploads/1796839100556-613a5034-9af6-4791-9302-96c27530e142.jpg"
     }
   ]
 }
