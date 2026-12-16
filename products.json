@@ -77,6 +77,13 @@
       "category": "Sunglasses",
       "price": 1250,
       "image": "https://ajaykumarsab91-eng.github.io/Ajayoptical/assets/uploads/1796840039122-f16fbea3-9e49-4d3b-ab19-990ca92b5ea5.png"
+    },
+    {
+      "id": "fd6bcf59-7c39-4a20-857d-ec877a41c7d0",
+      "name": "OPIUM",
+      "category": "Optical",
+      "price": 2200,
+      "image": "https://ajaykumarsab91-eng.github.io/Ajayoptical/assets/uploads/1797426820308-a2952199-a798-4534-b152-32f744b79006.png"
     }
   ]
 }
